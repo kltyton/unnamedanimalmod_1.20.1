@@ -1,0 +1,205 @@
+{
+  "frog.ambient": {
+    "subtitle": "subtitle.unnamedanimalmod.frog.ambient",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:frog/ambient"
+      }
+    ]
+  },
+  "frog.death": {
+    "subtitle": "subtitle.unnamedanimalmod.frog.death",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:frog/death"
+      }
+    ]
+  },
+  "frog.hurt": {
+    "subtitle": "subtitle.unnamedanimalmod.frog.hurt",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:frog/hurt"
+      }
+    ]
+  },
+  "southern_right_whale.ambient": {
+    "subtitle": "subtitle.unnamedanimalmod.southern_right_whale.ambient",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:southern_right_whale/ambient"
+      }
+    ]
+  },
+  "southern_right_whale.death": {
+    "subtitle": "subtitle.unnamedanimalmod.southern_right_whale.death",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:southern_right_whale/death"
+      }
+    ]
+  },
+  "southern_right_whale.hurt": {
+    "subtitle": "subtitle.unnamedanimalmod.southern_right_whale.hurt",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:southern_right_whale/hurt"
+      }
+    ]
+  },
+  "southern_right_whale.song": {
+    "subtitle": "subtitle.unnamedanimalmod.southern_right_whale.song",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:southern_right_whale/song"
+      }
+    ]
+  },
+  "greater_prairie_chicken.ambient": {
+    "subtitle": "subtitle.unnamedanimalmod.greater_prairie_chicken.ambient",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:greater_prairie_chicken/ambient"
+      }
+    ]
+  },
+  "greater_prairie_chicken.death": {
+    "subtitle": "subtitle.unnamedanimalmod.greater_prairie_chicken.death",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:greater_prairie_chicken/death"
+      }
+    ]
+  },
+  "greater_prairie_chicken.hurt": {
+    "subtitle": "subtitle.unnamedanimalmod.greater_prairie_chicken.hurt",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:greater_prairie_chicken/hurt"
+      }
+    ]
+  },
+  "greater_prairie_chicken.booming": {
+    "subtitle": "subtitle.unnamedanimalmod.greater_prairie_chicken.booming",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:greater_prairie_chicken/booming"
+      }
+    ]
+  },
+  "musk_ox.ambient": {
+    "subtitle": "subtitle.unnamedanimalmod.musk_ox.ambient",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:musk_ox/ambient"
+      }
+    ]
+  },
+  "musk_ox.death": {
+    "subtitle": "subtitle.unnamedanimalmod.musk_ox.death",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:musk_ox/death"
+      }
+    ]
+  },
+  "musk_ox.hurt": {
+    "subtitle": "subtitle.unnamedanimalmod.musk_ox.hurt",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:musk_ox/hurt"
+      }
+    ]
+  },
+  "marine_iguana.ambient": {
+    "subtitle": "subtitle.unnamedanimalmod.marine_iguana.ambient",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:marine_iguana/ambient"
+      }
+    ]
+  },
+  "marine_iguana.death": {
+    "subtitle": "subtitle.unnamedanimalmod.marine_iguana.death",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:marine_iguana/death"
+      }
+    ]
+  },
+  "marine_iguana.hurt": {
+    "subtitle": "subtitle.unnamedanimalmod.marine_iguana.hurt",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:marine_iguana/hurt"
+      }
+    ]
+  },
+  "marine_iguana.transforms": {
+    "subtitle": "subtitle.unnamedanimalmod.marine_iguana.transforms",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:marine_iguana/transforms"
+      }
+    ]
+  },
+  "capybara.ambient": {
+    "subtitle": "subtitle.unnamedanimalmod.capybara.ambient",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:capybara/ambient_1"
+      },
+      {
+        "name": "unnamedanimalmod:capybara/ambient_2"
+      }
+    ]
+  },
+  "capybara.death": {
+    "subtitle": "subtitle.unnamedanimalmod.capybara.death",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:capybara/death"
+      }
+    ]
+  },
+  "capybara.hurt": {
+    "subtitle": "subtitle.unnamedanimalmod.capybara.hurt",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:capybara/hurt"
+      }
+    ]
+  },
+  "mangrove_snake.ambient": {
+    "subtitle": "subtitle.unnamedanimalmod.mangrove_snake.ambient",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:mangrove_snake/ambient"
+      }
+    ]
+  },
+  "mangrove_snake.death": {
+    "subtitle": "subtitle.unnamedanimalmod.mangrove_snake.death",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:mangrove_snake/death"
+      }
+    ]
+  },
+  "mangrove_snake.hurt": {
+    "subtitle": "subtitle.unnamedanimalmod.mangrove_snake.hurt",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:mangrove_snake/hurt"
+      }
+    ]
+  },
+  "fiddler_crab.death": {
+    "subtitle": "subtitle.unnamedanimalmod.fiddler_crab.death",
+    "sounds": [
+      {
+        "name": "unnamedanimalmod:fiddler_crab/death"
+      }
+    ]
+  }
+}

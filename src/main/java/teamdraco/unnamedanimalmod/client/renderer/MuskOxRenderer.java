@@ -1,0 +1,26 @@
+package teamdraco.unnamedanimalmod.client.renderer;
+
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.resources.ResourceLocation;
+import teamdraco.unnamedanimalmod.UAMModelLayers;
+import teamdraco.unnamedanimalmod.UnnamedAnimalMod;
+import teamdraco.unnamedanimalmod.client.model.MuskOxModel;
+import teamdraco.unnamedanimalmod.common.entity.MuskOxEntity;
+import net.minecraft.client.renderer.entity.MobRenderer;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.api.distmarker.OnlyIn;
+
+@OnlyIn(Dist.CLIENT)
+public class MuskOxRenderer extends MobRenderer<MuskOxEntity, MuskOxModel<MuskOxEntity>> {
+    protected static final ResourceLocation ADULT = ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/musk_ox/adult.png");
+    protected static final ResourceLocation CHILD = ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/musk_ox/child.png");
+
+    public MuskOxRenderer(EntityRendererProvider.Context manager) {
+        super(manager, new MuskOxModel<>(manager.bakeLayer(UAMModelLayers.MUSK_OX)), 0.8f);
+    }
+
+    @Override
+    public ResourceLocation getTextureLocation(MuskOxEntity entity) {
+        return entity.isBaby() ? CHILD : ADULT;
+    }
+}

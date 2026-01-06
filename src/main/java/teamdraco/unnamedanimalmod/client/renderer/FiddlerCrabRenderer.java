@@ -1,0 +1,63 @@
+package teamdraco.unnamedanimalmod.client.renderer;
+
+import com.google.common.collect.Maps;
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.math.Axis;
+import net.minecraft.Util;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.MobRenderer;
+import net.minecraft.resources.ResourceLocation;
+import teamdraco.unnamedanimalmod.UAMModelLayers;
+import teamdraco.unnamedanimalmod.UnnamedAnimalMod;
+import teamdraco.unnamedanimalmod.client.model.FiddlerCrabModel;
+import teamdraco.unnamedanimalmod.common.entity.FiddlerCrabEntity;
+
+import java.util.Map;
+
+public class FiddlerCrabRenderer extends MobRenderer<FiddlerCrabEntity, FiddlerCrabModel<FiddlerCrabEntity>> {
+    public static final Map<Integer, ResourceLocation> TEXTURES = Util.make(Maps.newHashMap(), (hashMap) -> {
+        hashMap.put(0, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_0.png"));
+        hashMap.put(1, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_1.png"));
+        hashMap.put(2, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_2.png"));
+        hashMap.put(3, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_3.png"));
+        hashMap.put(4, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_4.png"));
+        hashMap.put(5, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_5.png"));
+        hashMap.put(6, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_7.png"));
+        hashMap.put(7, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_8.png"));
+        hashMap.put(8, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_9.png"));
+        hashMap.put(9, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_10.png"));
+        hashMap.put(10, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_11.png"));
+        hashMap.put(11, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_12.png"));
+        hashMap.put(12, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_13.png"));
+        hashMap.put(13, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_14.png"));
+        hashMap.put(14, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_15.png"));
+        hashMap.put(15, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_16.png"));
+        hashMap.put(16, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_17.png"));
+        hashMap.put(17, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_18.png"));
+        hashMap.put(18, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_19.png"));
+        hashMap.put(19, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/body_20.png"));
+        hashMap.put(20, ResourceLocation.fromNamespaceAndPath(UnnamedAnimalMod.MOD_ID, "textures/entity/fiddler_crab/kungsime.png"));
+    });
+
+    public FiddlerCrabRenderer(EntityRendererProvider.Context manager) {
+        super(manager, new FiddlerCrabModel<>(manager.bakeLayer(UAMModelLayers.FIDDLER_CRAB)), 0.3f);
+    }
+
+    @Override
+    public ResourceLocation getTextureLocation(FiddlerCrabEntity entity) {
+        String s = entity.getName().getString();
+
+        if (s.equals("Kungsime")) {
+            return TEXTURES.get(20);
+        }
+        else {
+            return TEXTURES.getOrDefault(entity.getVariant(), TEXTURES.get(0));
+        }
+    }
+
+    @Override
+    protected void setupRotations(FiddlerCrabEntity p_225621_1_, PoseStack p_225621_2_, float p_225621_3_, float p_225621_4_, float p_225621_5_) {
+        super.setupRotations(p_225621_1_, p_225621_2_, p_225621_3_, p_225621_4_, p_225621_5_);
+        p_225621_2_.mulPose(Axis.YP.rotationDegrees(90));
+    }
+}
